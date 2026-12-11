@@ -6,7 +6,7 @@ The folder name is a brand label. The Dartmouth proposal PDF prints **August 31,
 
 ![Honesty banner: no universal optimum, no physical time travel, no unmeasured silicon speed](assets/honesty-banner.svg)
 
-This directory is a public, non-proprietary teaching project: CPU simulations of a matrix mixer, a feedback fixed point, a finite Solomonoff-style mixture, and an online update that is allowed to get worse. Research notes are in [`../research/README.md`](../research/README.md). The handoff for another chat is [`../META-HANDOFF.md`](../META-HANDOFF.md).
+This directory is a public, non-proprietary teaching project: CPU simulations of a matrix mixer, a feedback fixed point, a finite Solomonoff-style mixture, and an online update that is allowed to get worse. Research notes are in [`../research/README.md`](research/README.md). The handoff for another chat is [`../META-HANDOFF.md`](META-HANDOFF.md).
 
 ## Open the demo
 
@@ -43,6 +43,6 @@ The PNG of the same chart is [assets/residual-frontier.png](assets/residual-fron
 
 ## Not done
 
-The files in [seeds/](seeds/) are the old untested sketches. Per-paper Solomonoff simulators, a Hebbian Rochester net, a More prover, a parallel-history script, and any physical Zynq run are planned. See [`../research/planned-simulations.json`](../research/planned-simulations.json).
+The files in [seeds/](seeds/) are the old untested sketches. Per-paper Solomonoff simulators, a Hebbian Rochester net, a More prover, a parallel-history script, and any physical Zynq run are planned. See [`../research/planned-simulations.json`](research/planned-simulations.json).
 
-Zynq UltraScale+ SKU tables and an explicitly unmeasured arithmetic example: [`../research/citations/amd-zynq-ultrascale-plus-mpsoc.md`](../research/citations/amd-zynq-ultrascale-plus-mpsoc.md).
+Zynq UltraScale+ SKU tables and an explicitly unmeasured arithmetic example: [`../research/citations/amd-zynq-ultrascale-plus-mpsoc.md`](research/citations/amd-zynq-ultrascale-plus-mpsoc.md).
